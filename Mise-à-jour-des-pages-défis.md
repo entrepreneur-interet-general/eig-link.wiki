@@ -24,7 +24,7 @@ Le code ci-dessous est à saisir à la suite des données _mentors_. Pour les r�
 - Vignettes des réalisations : [img/realisations/2021](https://github.com/entrepreneur-interet-general/site-eig/tree/master/img/realisations/2021)
 <br>format jpg ou png de 700x400px nommé : NomduDefi_NomDuLivrable_AAAA _sans accents, ni espaces_
 
-- Réalisations et livrables : [docs/DIG_livrables](https://github.com/entrepreneur-interet-general/site-eig/tree/master/docs/EIG4_livrables)
+- Réalisations et livrables : [docs/EIG4_livrables](https://github.com/entrepreneur-interet-general/site-eig/tree/master/docs/EIG4_livrables)
 <br>Vous pouvez charger des pdf des livrables, en version compressée, et nommé : NomduDefi_NomDuLivrable_MMAAAA
 
 
